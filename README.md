@@ -1,3 +1,6 @@
+## 👥 Integrantes
+- Juan — 071920005
+
 # localeats-ci-laboratorio
 
 Repositório específico para a atividade da **Aula 17 — Integração Contínua,
