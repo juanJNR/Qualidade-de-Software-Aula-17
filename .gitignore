@@ -1,0 +1,20 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais
+venv/
+env/
+.venv/
+
+# ===== Pytest =====
+.pytest_cache/
+.coverage
+resultados.xml
+
+# ===== Sistema Operacional / Editor =====
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
